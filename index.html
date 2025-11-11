@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AristoTools — Ferramentas úteis & gratuitas | Índice (Português)</title>
+  <meta name="description" content="AristoTools: coleção multilíngue de utilitários web — calculadoras, validadores, codificadores e mais. Páginas otimizadas para SEO em PT/EN/ES." />
+  <link rel="canonical" href="https://aristotools.example/pt/" />
+  <link rel="alternate" hreflang="pt" href="https://aristotools.example/pt/" />
+  <link rel="alternate" hreflang="es" href="https://aristotools.example/es/" />
+  <link rel="alternate" hreflang="en" href="https://aristotools.example/en/" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="AristoTools" />
+  <meta property="og:title" content="AristoTools — Ferramentas úteis & gratuitas" />
+  <meta property="og:description" content="Coleção multilíngue de utilitários web — calculadoras, validadores, codificadores e mais." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aristotools.example/pt/" />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AristoTools",
+    "url": "https://aristotools.example/",
+    "description": "Coleção multilíngue de utilitários web: calculadoras, validadores, codificadores e muito mais.",
+    "potentialAction": [{
+      "@type": "SearchAction",
+      "target": "https://aristotools.example/{search_term_string}",
+      "query-input": "required name=search_term_string"
+    }]
+  }
+  </script>
+
+  <!-- Fonte do logotipo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+
+  <style>
+
+/* Hack rápido para reduzir todos os espaços verticais */
+* {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  line-height: 1.2 !important; /* ajusta o espaçamento entre linhas */
+}
+
+
+    :root {
+      /* Paleta baseada no logo */
+      --azul-escuro: #1e2440;
+      --azul-medio: #32497a;
+      --dourado: #f5c18a;
+      --bege: #fefffe;
+      --marrom: #7b5a35;
+      --branco: #ffffff;
+      --fundo: var(--azul-escuro);
+      --texto: var(--bege);
+      --card: #26345c;
+      --sombra: 0 6px 20px rgba(0,0,0,0.2);
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--fundo);
+      color: var(--texto);
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      background: linear-gradient(90deg, var(--azul-escuro), var(--azul-medio));
+      box-shadow: var(--sombra);
+    }
+
+    header .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    header img {
+      height: 300px;
+      width: 300px;
+      border-radius: 50%;
+    }
+
+
+    nav.lang a {
+      text-decoration: none;
+      color: var(--bege);
+      font-weight: 500;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: all .2s;
+    }
+    nav.lang a:hover { background: rgba(255,255,255,0.1); }
+    nav.lang a[aria-current="page"] { background: var(--dourado); color: var(--azul-escuro); }
+
+    .hero {
+      text-align: center;
+      padding: 48px 20px;
+      background: radial-gradient(circle at top, var(--azul-medio), var(--azul-escuro));
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      margin: 0;
+      color: var(--dourado);
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 16px auto 0;
+      font-size: 1rem;
+      color: var(--bege);
+    }
+
+    main {
+      flex: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: var(--sombra);
+      padding: 20px;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      color: var(--dourado);
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--bege);
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    .tools-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .tools-list a {
+      display: block;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--texto);
+      transition: background .2s, border .2s;
+    }
+
+    .tools-list a:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: var(--dourado);
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      background: var(--azul-medio);
+      color: var(--bege);
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+
+    /* Espaço reservado para anúncios */
+    .ads-area {
+      background: rgba(255,255,255,0.05);
+      border: 1px dashed rgba(255,255,255,0.15);
+      text-align: center;
+      padding: 24px;
+      border-radius: 12px;
+      color: var(--bege);
+      font-size: 0.85rem;
+    }
+header {
+  display: flex;
+  flex-direction: column; /* Coloca logo e botões em coluna */
+  align-items: center;    /* Centraliza horizontalmente */
+  padding: 16px 24px;
+  background: linear-gradient(90deg, var(--azul-escuro), var(--azul-medio));
+  box-shadow: var(--sombra);
+}
+
+header .logo-area img {
+  height: 300px; /* ajuste conforme preferir */
+  width: 300px;
+  border-radius: 50%;
+  margin-bottom: 16px; /* espaço entre logo e botões */
+}
+
+.language-buttons {
+  display: flex;
+  gap: 12px; /* espaço entre os botões */
+}
+
+.lang-btn {
+  background: var(--dourado);
+  color: var(--azul-escuro);
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.lang-btn:hover {
+  transform: scale(1.1);
+}
+
+    
+  </style>
+</head>
+<body>
+ <header>
+  <div class="logo-area">
+    <img src="logo.png" alt="AristoTools Logo" />
+  </div>
+  <div class="language-buttons">
+    <a href="/pt/" class="lang-btn">PT</a>
+    <a href="/en/" class="lang-btn">EN</a>
+    <a href="/es/" class="lang-btn">ES</a>
+  </div>
+</header>
+
+
+  <section class="hero">
+    <p>AristoTools: A sua coleção de utilitários online gratuitos!</p>
+
+  </section>
+
+  <main>
+    <div class="ads-area">Espaço reservado para anúncios (Adsense responsivo)</div>
+
+    <section>
+      <h2 style="color: var(--dourado); text-align:center; font-size:1.5rem;">Ferramentas principais</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Financeiro</h3>
+                   <ul class="tools-list">
+            <li><a href="/pt/calculadora-juros-compostos/">Calculadora de Juros Compostos</a></li>
+            <li><a href="/pt/calculadora-juros-simples/">Calculadora de Juros Simples</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Validação</h3>
+          <ul class="tools-list">
+            <li><a href="/pt/validar-cpf/">Validador de CPF</a></li>
+            <li><a href="/pt/validar-email/">Validador de Email</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Codificação</h3>
+          <ul class="tools-list">
+            <li><a href="/pt/base64/">Base64</a></li>
+            <li><a href="/pt/hash/">Gerador de Hash</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Utilitários</h3>
+          <ul class="tools-list">
+            <li><a href="/pt/gerador-senha/">Gerador de Senhas</a></li>
+            <li><a href="/pt/conversor-unidades/">Conversor de Unidades</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="ads-area">Espaço reservado para bloco de anúncios adicional</div>
+  </main>
+
+  <footer>
+    © 2025 AristoTools — Ferramentas gratuitas com clareza filosófica
+  </footer>
+</body>
+</html>
